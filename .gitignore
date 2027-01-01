@@ -1,0 +1,14 @@
+*.exe
+*.lnk
+*.dll
+__pycache__/
+*.pyc
+.venv/
+.env*
+*.log
+silk-check.txt
+render/*.jpg
+render/pearl-proof*.png
+render/*.mp4
+preview.mp4
+Thumbs.db
